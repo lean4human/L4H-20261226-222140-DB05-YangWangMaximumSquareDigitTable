@@ -9,5 +9,34 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-222140-DB05-YangWangMaximumSquareDigitTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "092f337a0532a6aa8133c29a2e8244a3d1515aaede51d05894f0dc9979788a31",
+      "source": {
+        "revision": "4b6be6eef198ad522589b3fd1643711836d9c96b",
+        "path": "README.md",
+        "sha256": "bcc84e39f943fabd33a22de2b2311d4ae80eae2f5c9c015ef75dc9a54063b319",
+        "authors": [
+          "Zhining Yang",
+          "Jinyuan Wang"
+        ],
+        "locator": "Zhining Yang, OEIS A379603, revision twenty-nine, lines two through five, the first twenty-one maxima. Lines fourteen through sixteen specify the offset and the extension.",
+        "prior_credit": "Zhining Yang supplied the first nineteen values in December 2024. Jinyuan Wang added the values at lengths twenty and twenty-one on the same day."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $d$, let $a(d)$ be the largest $d$-digit positive integer whose square uses only the decimal digits $6,7,8,9$, when such an integer exists.\n\nFor each length from one through twenty-one a maximum exists. The values are\n\n$a(1)=3$  \n$a(2)=83$  \n$a(3)=937$  \n$a(4)=9833$  \n$a(5)=98336$  \n$a(6)=998333$  \n$a(7)=9994833$  \n$a(8)=99983333$  \n$a(9)=999939437$  \n$a(10)=9999833333$  \n$a(11)=99998333336$  \n$a(12)=999998333333$  \n$a(13)=9999983333336$  \n$a(14)=99999983333333$  \n$a(15)=999999833333336$  \n$a(16)=9999999833333333$  \n$a(17)=99999998333333336$  \n$a(18)=999999998333333333$  \n$a(19)=9999999983333333336$  \n$a(20)=99999999983333333333$  \n$a(21)=999999999833333333336$",
+          "title": "The first twenty-one maximum roots with all square digits above five",
+          "value": "The table requires twenty-one exact maxima, including nine lengths preceding the joint conjecture. A list of qualifying squares alone would not establish these values."
+        },
+        "zh": {
+          "statement": "对每个正整数 $d$，考虑平方的十进制数字都属于 $\\{6,7,8,9\\}$ 的 $d$ 位正整数。若存在这样的数，记其中最大的为 $a(d)$。\n\n从一位数到二十一位数，每个位数都有最大值。各项为\n\n$a(1)=3$  \n$a(2)=83$  \n$a(3)=937$  \n$a(4)=9833$  \n$a(5)=98336$  \n$a(6)=998333$  \n$a(7)=9994833$  \n$a(8)=99983333$  \n$a(9)=999939437$  \n$a(10)=9999833333$  \n$a(11)=99998333336$  \n$a(12)=999998333333$  \n$a(13)=9999983333336$  \n$a(14)=99999983333333$  \n$a(15)=999999833333336$  \n$a(16)=9999999833333333$  \n$a(17)=99999998333333336$  \n$a(18)=999999998333333333$  \n$a(19)=9999999983333333336$  \n$a(20)=99999999983333333333$  \n$a(21)=999999999833333333336$",
+          "title": "平方各位数字都大于五的最大整数的前二十一项",
+          "value": "表中有二十一个精确最大值，其中九个位数在联合猜想的范围之外。逐项核对平方的数位后，仍需排除所有更大且位数相同的整数。"
+        }
+      }
+    }
+  }
 }
