@@ -1,0 +1,118 @@
+{
+  "clauses": [
+    {
+      "excerpt": "n-digit number",
+      "id": "length",
+      "lean_fragment": "10 ^ (d - 1) ≤ x ∧ x < 10 ^ d",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "whose square",
+      "id": "square",
+      "lean_fragment": "10 ^ i ≤ x ^ 2",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "only digits greater than 5",
+      "id": "digits",
+      "lean_fragment": "5 < (x ^ 2 / 10 ^ i) % 10",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "largest",
+      "id": "max",
+      "lean_fragment": "yangAdmissible d x ∧ ∀ y : ℕ, yangAdmissible d y → y ≤ x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "3,83,937,9833,98336,998333,9994833,99983333,999939437,9999833333,",
+      "id": "first",
+      "lean_fragment": "3,83,937,9833,98336,998333,9994833,99983333,999939437,9999833333,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "99998333336,999998333333,9999983333336,99999983333333,",
+      "id": "middle",
+      "lean_fragment": "99998333336,999998333333,9999983333336,99999983333333,",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "999999833333336,9999999833333333,99999998333333336,999999998333333333,9999999983333333336,99999999983333333333,999999999833333333336",
+      "id": "last",
+      "lean_fragment": "999999833333336,9999999833333333,99999998333333336,999999998333333333,9999999983333333336,99999999983333333333,999999999833333333336",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(n) is the largest",
+      "id": "order",
+      "lean_fragment": "∀ i : Fin yangData.length, yangMaximum (i.val + 1) (yangData.get i)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-4b6be6eef198ad522589b3fd1643711836d9c96b",
+  "reading": {
+    "en": {
+      "contribution": "The table requires twenty-one exact maxima, including nine lengths preceding the joint conjecture. A list of qualifying squares alone would not establish these values.",
+      "credit": "Zhining Yang supplied the first nineteen values in December 2024. Jinyuan Wang added the values at lengths twenty and twenty-one on the same day.",
+      "motivation": "The square of 937 is 877969. Finding a qualifying root is only the first step. Which larger three-digit roots can be ruled out, and how far does the same check extend?",
+      "statement": "For each positive integer $d$, let $a(d)$ be the largest $d$-digit positive integer whose square uses only the decimal digits $6,7,8,9$, when such an integer exists.\n\nFor each length from one through twenty-one a maximum exists. The values are\n\n$a(1)=3$  \n$a(2)=83$  \n$a(3)=937$  \n$a(4)=9833$  \n$a(5)=98336$  \n$a(6)=998333$  \n$a(7)=9994833$  \n$a(8)=99983333$  \n$a(9)=999939437$  \n$a(10)=9999833333$  \n$a(11)=99998333336$  \n$a(12)=999998333333$  \n$a(13)=9999983333336$  \n$a(14)=99999983333333$  \n$a(15)=999999833333336$  \n$a(16)=9999999833333333$  \n$a(17)=99999998333333336$  \n$a(18)=999999998333333333$  \n$a(19)=9999999983333333336$  \n$a(20)=99999999983333333333$  \n$a(21)=999999999833333333336$",
+      "title": "The first twenty-one maximum roots with all square digits above five"
+    },
+    "zh": {
+      "contribution": "表中有二十一个精确最大值，其中九个位数在联合猜想的范围之外。逐项核对平方的数位后，仍需排除所有更大且位数相同的整数。",
+      "credit": "Zhining Yang 于 2024 年 12 月给出前十九项。Jinyuan Wang 在同一天补上第二十项和第二十一项。",
+      "motivation": "937 的平方是 877969。找到一个符合条件的数之后，还要排除哪些更大的三位数？同样的检查怎样推广到更多位数？",
+      "statement": "对每个正整数 $d$，考虑平方的十进制数字都属于 $\\{6,7,8,9\\}$ 的 $d$ 位正整数。若存在这样的数，记其中最大的为 $a(d)$。\n\n从一位数到二十一位数，每个位数都有最大值。各项为\n\n$a(1)=3$  \n$a(2)=83$  \n$a(3)=937$  \n$a(4)=9833$  \n$a(5)=98336$  \n$a(6)=998333$  \n$a(7)=9994833$  \n$a(8)=99983333$  \n$a(9)=999939437$  \n$a(10)=9999833333$  \n$a(11)=99998333336$  \n$a(12)=999998333333$  \n$a(13)=9999983333336$  \n$a(14)=99999983333333$  \n$a(15)=999999833333336$  \n$a(16)=9999999833333333$  \n$a(17)=99999998333333336$  \n$a(18)=999999998333333333$  \n$a(19)=9999999983333333336$  \n$a(20)=99999999983333333333$  \n$a(21)=999999999833333333336$",
+      "title": "平方各位数字都大于五的最大整数的前二十一项"
+    }
+  },
+  "repository": "lean4human/L4H-20261226-222140-DB05-YangWangMaximumSquareDigitTable",
+  "review_scope": {
+    "boundary_cases": "The list starts at length one. Its zero-based index is increased by one. The last value is tested at length twenty-one. Each square is positive, so the digit bound reaches its most significant nonzero digit.",
+    "correspondence": {
+      "conclusion": "Every listed entry is eligible at the corresponding length and bounds every other eligible root from above.",
+      "correspondence": "The index ranges over all twenty-one entries. Each term must attain the given maximum at its own length, counting the digits of the root rather than the square.",
+      "definitions": "The length d and root x are natural numbers. The lengths under consideration are positive. Base ten powers bound the root. Division and remainder extract the digits of its square.",
+      "hypotheses": "For each positive integer $d$, consider integers $x$ with $10^{d-1}\\le x<10^d$. Use the usual decimal expansion of $x^2$ without leading zeros.",
+      "reviewer": "site-review-SONABv_L4woOoyjknT5bizJrX6D_IV1GznQyDr72AWY",
+      "scope": "The list starts at length one. Its zero-based index is increased by one. The last value is tested at length twenty-one. Each square is positive, so the digit bound reaches its most significant nonzero digit.",
+      "source_statement": "For each positive integer $d$, let $a(d)$ be the largest $d$-digit positive integer whose square uses only the decimal digits $6,7,8,9$, when such an integer exists.\n\nFor each length from one through twenty-one a maximum exists. The values are\n\n$a(1)=3$  \n$a(2)=83$  \n$a(3)=937$  \n$a(4)=9833$  \n$a(5)=98336$  \n$a(6)=998333$  \n$a(7)=9994833$  \n$a(8)=99983333$  \n$a(9)=999939437$  \n$a(10)=9999833333$  \n$a(11)=99998333336$  \n$a(12)=999998333333$  \n$a(13)=9999983333336$  \n$a(14)=99999983333333$  \n$a(15)=999999833333336$  \n$a(16)=9999999833333333$  \n$a(17)=99999998333333336$  \n$a(18)=999999998333333333$  \n$a(19)=9999999983333333336$  \n$a(20)=99999999983333333333$  \n$a(21)=999999999833333333336$"
+    },
+    "dependencies": "Natural number arithmetic, decimal digits, finite indexing and comparison.",
+    "domains": "The length d and root x are natural numbers. The lengths under consideration are positive. Base ten powers bound the root. Division and remainder extract the digits of its square.",
+    "nonvacuity": "Three squares to nine. The ten-digit candidate 9999833333 has square 99996666687777888889.",
+    "preparer": "site-publication-4b6be6eef198ad522589b3fd1643711836d9c96b",
+    "reviewer": "site-review-SONABv_L4woOoyjknT5bizJrX6D_IV1GznQyDr72AWY",
+    "source_sha256": "bcc84e39f943fabd33a22de2b2311d4ae80eae2f5c9c015ef75dc9a54063b319",
+    "target_digest": "092f337a0532a6aa8133c29a2e8244a3d1515aaede51d05894f0dc9979788a31"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhining Yang",
+      "Jinyuan Wang"
+    ],
+    "locator": "Zhining Yang, OEIS A379603, revision twenty-nine, lines two through five, the first twenty-one maxima. Lines fourteen through sixteen specify the offset and the extension.",
+    "path": "README.md",
+    "prior_credit": "Zhining Yang supplied the first nineteen values in December 2024. Jinyuan Wang added the values at lengths twenty and twenty-one on the same day.",
+    "revision": "4b6be6eef198ad522589b3fd1643711836d9c96b",
+    "sha256": "bcc84e39f943fabd33a22de2b2311d4ae80eae2f5c9c015ef75dc9a54063b319"
+  },
+  "source_digest": "bcc84e39f943fabd33a22de2b2311d4ae80eae2f5c9c015ef75dc9a54063b319",
+  "sources": {
+    "README.md": {
+      "sha256": "bcc84e39f943fabd33a22de2b2311d4ae80eae2f5c9c015ef75dc9a54063b319"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Basic\n\ndef yangAdmissible (d x : ℕ) : Prop :=\n  10 ^ (d - 1) ≤ x ∧ x < 10 ^ d ∧\n    ∀ i : ℕ, 10 ^ i ≤ x ^ 2 → 5 < (x ^ 2 / 10 ^ i) % 10\n\ndef yangMaximum (d x : ℕ) : Prop :=\n  yangAdmissible d x ∧ ∀ y : ℕ, yangAdmissible d y → y ≤ x\n\ndef yangData : List ℕ :=\n  [3,83,937,9833,98336,998333,9994833,99983333,999939437,9999833333,99998333336,999998333333,9999983333336,99999983333333,999999833333336,9999999833333333,99999998333333336,999999998333333333,9999999983333333336,99999999983333333333,999999999833333333336]\n\ndef wishpool_target_prop : Prop :=\n  ∀ i : Fin yangData.length, yangMaximum (i.val + 1) (yangData.get i)\n",
+    "state": "preparing",
+    "target_digest": "092f337a0532a6aa8133c29a2e8244a3d1515aaede51d05894f0dc9979788a31"
+  },
+  "target_id": "proposition"
+}
