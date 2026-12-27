@@ -1,4 +1,4 @@
-import Check
+import DigitCover
 namespace Yang
 lemma skip1x1 : Clear 1 1 6 := block 1 1 6 [(2, 0), (6, 1)] (by decide +kernel)
 theorem max1 : yangMaximum 1 3 := finish 1 3 (by decide) (by decide) (by decide +kernel) skip1x1
